@@ -1,0 +1,22 @@
+Q("08 II. Bayezid",[
+["II. Bayezid'in babası kimdir?","Fatih","II. Murad","Yavuz","Cem Sultan"],
+["II. Bayezid şehzadeliğinde nerede sancak beyiydi?","Amasya","Trabzon","Manisa","Kütahya"],
+["Cem Sultan hangi şehirde hükümdarlığını ilan etti?","Bursa","Konya","Edirne","Amasya"],
+["1481'de Bayezid Cem'i nerede yendi?","Yenişehir","Otlukbeli","Çaldıran","Ankara"],
+["Cem Sultan ilk yenilgisinden sonra nereye sığındı?","Memlüklere","Safevilere","Venedik'e","Ruslara"],
+["Cem Sultan hangi adadaki şövalyelere sığındı?","Rodos","Malta","Kıbrıs","Girit"],
+["Cem Sultan hangi yıl öldü?","1495","1481","1512","1503"],
+["Cem olayı Osmanlı siyasetini nasıl etkiledi?","Batı'ya büyük seferleri kısıtladı","Mısır'ın alınmasını sağladı","Başkenti değiştirdi","Yeniçeriliği bitirdi"],
+["II. Bayezid döneminde hangi devletle savaşılıp üstünlük sağlanamadı?","Memlükler","Bizans","Portekiz","Rusya"],
+["1499'da alınan deniz kalesi hangisidir?","İnebahtı","Otranto","Preveze","Cerbe"],
+["1500'de alınan Mora kaleleri hangileridir?","Modon ve Koron","Kili ve Akkerman","Belgrad ve Budin","Rodos ve Malta"],
+["Modon ve Koron kimden alındı?","Venedik","Ceneviz","İspanya","Bizans"],
+["İspanya'daki Müslüman ve Yahudilere yardım için öne çıkan denizci kimdir?","Kemal Reis","Piyale Paşa","Kılıç Ali","Seydi Ali"],
+["II. Bayezid'in yumuşak ve dindar kişiliği nedeniyle anılan sıfatı nedir?","Veli","Yavuz","Yıldırım","Genç"],
+["II. Bayezid'in mahlası nedir?","Adlî","Avni","Muhibbi","Selimî"],
+["Edirne'de hastanesiyle ünlü külliye hangi padişahındır?","II. Bayezid","II. Murad","Yavuz","I. Ahmed"],
+["II. Bayezid hangi yıl tahttan çekildi?","1512","1509","1520","1495"],
+["II. Bayezid'i tahttan çekilmeye zorlayan güç kimdir?","Yeniçeriler","Ulema","Venedik","Memlükler"],
+["II. Bayezid nereye giderken vefat etti?","Dimetoka","Bursa","Amasya","Konya"],
+["Hangisi II. Bayezid'in oğlu değildir?","Cem","Korkut","Ahmed","Selim"]
+]);

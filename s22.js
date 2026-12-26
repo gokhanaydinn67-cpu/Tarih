@@ -1,0 +1,22 @@
+Q("19 IV. Mehmed",[
+["IV. Mehmed'in lakabı nedir?","Avcı","Genç","Sarı","Yavuz"],
+["IV. Mehmed kaçıncı padişahtır?","19.","18.","20.","21."],
+["IV. Mehmed hangi yıllar arasında hüküm sürdü?","1648-1687","1640-1648","1687-1691","1695-1703"],
+["IV. Mehmed tahta yaklaşık kaç yaşında çıktı?","6","13","18","25"],
+["1656'daki Çınar Vakası hangi padişah dönemindedir?","IV. Mehmed","İbrahim","IV. Murad","III. Ahmed"],
+["Şartlar öne sürerek sadrazam olan kimdir?","Köprülü Mehmed Paşa","Tarhuncu Ahmed","Kara Mustafa","Sokullu"],
+["Köprülü Mehmed Paşa hangi yıl sadrazam oldu?","1656","1648","1676","1683"],
+["Köprülü Mehmed'den sonra sadrazam olan oğlu kimdir?","Fazıl Ahmed Paşa","Fazıl Mustafa","Amcazade Hüseyin","Kara Mustafa"],
+["1663'te alınan ünlü kale hangisidir?","Uyvar","Kanije","Eğri","Azak"],
+["1664'te Avusturya ile yapılan antlaşma hangisidir?","Vasvar","Zitvatorok","Karlofça","Bucaş"],
+["Girit'te Kandiye hangi yıl alındı?","1669","1645","1672","1683"],
+["1672'de Lehistan'la yapılan antlaşma hangisidir?","Bucaş","Vasvar","Bahçesaray","Pasarofça"],
+["Bucaş'la alınan bölge hangisidir?","Podolya","Banat","Mora","Kırım"],
+["1681'de Rusya ile yapılan antlaşma hangisidir?","Bahçesaray","İstanbul","Prut","Yaş"],
+["II. Viyana Kuşatması hangi yıldır?","1683","1529","1699","1672"],
+["II. Viyana Kuşatması'nı yöneten sadrazam kimdir?","Merzifonlu Kara Mustafa","Fazıl Ahmed","Köprülü Mehmed","Sokullu"],
+["Viyana'nın yardımına koşan Leh kralı kimdir?","Jan Sobieski","II. Lajos","Sigismund","Ladislas"],
+["1684'te Osmanlıya karşı kurulan birlik hangisidir?","Kutsal İttifak","Üçlü İtilaf","Balkan Birliği","Cambrai Birliği"],
+["1686'da kaybedilen önemli şehir hangisidir?","Budin","Belgrad","Edirne","Bağdat"],
+["IV. Mehmed'den sonra tahta kim geçti?","II. Süleyman","II. Ahmed","II. Mustafa","III. Ahmed"]
+]);

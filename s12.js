@@ -1,0 +1,22 @@
+Q("09 Yavuz Sultan Selim",[
+["Yavuz Selim'in babası kimdir?","II. Bayezid","Fatih","Kanuni","Cem Sultan"],
+["Yavuz tahta kimin desteğiyle geçti?","Yeniçeriler","Venedik","Memlükler","Safeviler"],
+["Yavuz'un taht mücadelesi verdiği kardeşlerden biri kimdir?","Ahmed","Cem","Mustafa","Cihangir"],
+["Şah İsmail hangi devletin hükümdarıdır?","Safevi","Akkoyunlu","Memlük","Timurlu"],
+["Çaldıran zaferinden sonra hangi şehre girildi?","Tebriz","İsfahan","Bağdat","Kahire"],
+["Çaldıran'da Osmanlının önemli üstünlüğü neydi?","Ateşli silahlar","Filler","Donanma","Zırhlı araçlar"],
+["Diyarbakır çevresinin Osmanlıya katılmasında rol oynayan âlim kimdir?","İdris-i Bitlisi","Ali Kuşçu","Molla Gürani","Akşemseddin"],
+["Mercidabık hangi ülkededir?","Suriye","Mısır","Irak","İran"],
+["Mercidabık sonucunda hangi bölge alındı?","Suriye","Kuzey Afrika","Macaristan","Azerbaycan"],
+["Ridaniye sonucunda hangi devlet yıkıldı?","Memlük","Safevi","Akkoyunlu","Trabzon Rum"],
+["Ridaniye Savaşı hangi şehrin yakınında yapıldı?","Kahire","Halep","Şam","Tebriz"],
+["Mısır'ın alınmasıyla hangi ticaret yolu denetime girdi?","Baharat Yolu","Kürk Yolu","Amber Yolu","Atlantik yolu"],
+["Kutsal emanetler hangi padişah döneminde İstanbul'a getirildi?","Yavuz","Fatih","Kanuni","I. Ahmed"],
+["Yavuz'un benimsediği unvan hangisidir?","Hâdimü'l-Haremeyn","Kayser-i Rum","Hüdavendigâr","Gazi Hünkâr"],
+["Hicaz hangi padişah döneminde Osmanlıya bağlandı?","Yavuz","Fatih","II. Bayezid","III. Murad"],
+["Yavuz döneminde geliştirilen tersane nerededir?","Haliç","Gelibolu","Sinop","İzmit"],
+["Yavuz döneminde dünya haritasını sunan denizci kimdir?","Piri Reis","Barbaros","Turgut Reis","Kemal Reis"],
+["Yavuz yaklaşık kaç yıl hüküm sürdü?","8","18","30","46"],
+["Yavuz'dan sonra tahta kim geçti?","Süleyman","Ahmed","II. Selim","Korkut"],
+["Aşağıdakilerden doğru sıralama hangisidir?","Çaldıran, Mercidabık, Ridaniye","Ridaniye, Çaldıran, Mercidabık","Mercidabık, Ridaniye, Çaldıran","Çaldıran, Ridaniye, Mercidabık"]
+]);

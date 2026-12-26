@@ -1,0 +1,22 @@
+Q("06 II. Murad",[
+["II. Murad kaçıncı padişahtır?","6.","5.","7.","8."],
+["II. Murad'ın babası kimdir?","I. Mehmed","I. Bayezid","II. Mehmed","Musa Çelebi"],
+["II. Murad ilk kez hangi yıl tahta geçti?","1421","1413","1444","1451"],
+["II. Murad'ın tahta çıkınca bastırdığı büyük isyan kimindir?","Düzmece Mustafa","Şeyh Bedreddin","Şahkulu","Patrona Halil"],
+["II. Murad İstanbul'u hangi yıl kuşattı?","1422","1430","1448","1453"],
+["1430'da Selanik kimden alındı?","Venedik","Ceneviz","Macaristan","Sırbistan"],
+["Varna'dan önce 1444'te Macarlarla hangi antlaşma yapıldı?","Edirne-Segedin","Karlofça","Zitvatorok","Amasya"],
+["II. Murad 1444'te tahtı kime bıraktı?","Oğlu Mehmed'e","Kardeşi Mustafa'ya","Çandarlı'ya","Oğlu Alaeddin'e"],
+["Varna Savaşı hangi yıl yapıldı?","1444","1448","1453","1396"],
+["Varna'da ölen Macar kralı kimdir?","Ladislas","Sigismund","II. Lajos","Matthias"],
+["Haçlıların ünlü Macar komutanı kimdir?","Jan Hunyadi","İskender Bey","Miloş Obiliç","Andrea Doria"],
+["II. Kosova Savaşı hangi yıl yapıldı?","1448","1389","1444","1456"],
+["II. Kosova'nın önemli sonucu nedir?","Balkanlarda Türk varlığı kesinleşti","İstanbul alındı","Macaristan alındı","Mora kaybedildi"],
+["1446'da yaşanan yeniçeri ayaklanması hangi adla anılır?","Buçuktepe","Patrona","Kabakçı","Çınar Vakası"],
+["II. Murad döneminde Arnavutluk'ta isyan eden kimdir?","İskender Bey","Vlad","Lazar","Hunyadi"],
+["Edirne'deki Üç Şerefeli Camii'yi yaptıran kimdir?","II. Murad","Fatih","I. Mehmed","II. Bayezid"],
+["II. Murad döneminin güçlü vezir-i azamı kimdir?","Çandarlı Halil Paşa","Zağanos Paşa","Sokullu","İbrahim Paşa"],
+["II. Murad'ın türbesi nerededir?","Bursa Muradiye","Edirne","İstanbul","Amasya"],
+["II. Murad hangi yıl öldü?","1451","1444","1453","1481"],
+["Aşağıdakilerden en önce olan hangisidir?","Selanik'in alınması","Varna","Buçuktepe","II. Kosova"]
+]);
