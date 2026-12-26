@@ -1,45 +1,67 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-body{margin:0;padding:16px;background:#1b1612;color:#f3e9d8;font:18px sans-serif}
-h1{font-size:22px;color:#e0b354}
-button{display:block;width:100%;margin:8px 0;padding:14px;border:1px solid #5a4a36;border-radius:10px;background:#2a221b;color:inherit;font-size:17px;text-align:left}
-.ok{background:#2e6b3a}.no{background:#8a2f2a}
-</style></head><body><div id="app"></div>
+*{box-sizing:border-box}
+body{margin:0;padding:16px 16px 96px;min-height:100vh;background:linear-gradient(160deg,#fff8ea,#f1dfbd) fixed;color:#140c06;font:600 19px sans-serif}
+h1{font-family:serif;color:#6e1a1f;text-align:center;font-size:31px;margin:14px 0 4px}
+p{text-align:center;color:#4a3418;margin:4px 0 16px}
+h3{color:#6e1a1f;font-size:17px;letter-spacing:2px;margin:22px 0 6px}
+button{display:flex;justify-content:space-between;align-items:center;width:100%;margin:9px 0;padding:16px;border:2px solid #b8924e;border-radius:16px;background:#fffdf8;color:inherit;font-size:19px;font-weight:600;text-align:left;box-shadow:0 3px 8px #7a5a2022}
+button:disabled{opacity:.55}
+.ana{background:linear-gradient(135deg,#c0464b,#97282f);color:#fff;border-color:#e8bc5c;font-size:20px;padding:20px}
+.kart{background:#fff;border:2px solid #e8bc5c;color:#000;border-radius:18px;padding:22px 18px;margin:12px 0 18px;font-size:23px;font-weight:700;text-align:center}
+.cubuk{height:8px;background:#00000014;border-radius:4px;overflow:hidden}
+.cubuk div{height:100%;background:#e8bc5c}
+button.ok{background:#bfe8c4;border-color:#2e7a42}button.no{background:#f6c1ba;border-color:#b0352c}
+.alt{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 16px;background:#fbf1dcf5;border-top:1px solid #d8bd88}
+.alt button{margin:0;justify-content:center;padding:14px}
+</style></head><body><div id="app"></div><div class="alt" id="alt"></div>
 <script>
 var ALL=[];
 function Q(grup,liste){liste.forEach(function(x){ALL.push({g:grup,s:x[0],d:x[1],y:x.slice(2)})})}
 for(var i=1;i<=80;i++)document.write('<script src="s'+(i<10?'0':'')+i+'.js"><\/script>');
 </script>
 <script>
-var app=document.getElementById('app'),list,no,dogru;
+var app=document.getElementById('app'),alt=document.getElementById('alt'),list,no,dogru;
 var yanlis={};try{yanlis=JSON.parse(localStorage.getItem('yanlis'))||{}}catch(e){}
 function kaydet(){localStorage.setItem('yanlis',JSON.stringify(yanlis))}
 function karistir(a){for(var i=a.length-1;i>0;i--){var j=Math.random()*(i+1)|0,t=a[i];a[i]=a[j];a[j]=t}return a}
-function el(tag,text,fn){var e=document.createElement(tag);e.textContent=text;if(fn)e.onclick=fn;app.appendChild(e);return e}
+function el(tag,text,cls,fn,yer){var e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;if(fn)e.onclick=fn;(yer||app).appendChild(e);return e}
+function temizle(){app.innerHTML='';alt.innerHTML='';alt.style.display='none';window.scrollTo(0,0)}
+function altDugme(t,fn){alt.style.display='flex';el('button',t,'',fn,alt)}
+function satir(t,a,cls){var b=el('button',t,cls,function(){basla(a)});el('span',a.length+' soru','',null,b);b.disabled=!a.length}
 function menu(){
- app.innerHTML='';el('h1','Osmanlı Tarihi ('+ALL.length+' soru)');
- el('button','Karışık test',function(){basla(ALL)});
- var w=ALL.filter(function(q){return yanlis[q.s]});
- el('button','Yanlışlarım ('+w.length+')',function(){if(w.length)basla(w)});
+ temizle();el('h1','☪ Osmanlı Tarihi');el('p',ALL.length+' soru');
+ satir('🎲 Karışık test',ALL,'ana');
+ satir('❗ Yanlışlarım',ALL.filter(function(q){return yanlis[q.s]}));
+ el('h3','DÖNEMLER');
+ [['Kuruluş',1,6],['Yükseliş',7,12],['Duraklama ve Gerileme',13,29]].forEach(function(d){
+  satir(d[0],ALL.filter(function(q){var n=parseInt(q.g,10);return n>=d[1]&&n<=d[2]}));
+ });
+ el('h3','PADİŞAHLAR');
  var g={};ALL.forEach(function(q){(g[q.g]=g[q.g]||[]).push(q)});
- Object.keys(g).forEach(function(k){el('button',k+' ('+g[k].length+')',function(){basla(g[k])})});
+ Object.keys(g).sort().forEach(function(k){satir(k,g[k])});
 }
 function basla(a){list=karistir(a.slice()).slice(0,20);no=0;dogru=0;sor()}
 function sor(){
- app.innerHTML='';window.scrollTo(0,0);
- if(no>=list.length){el('h1','Sonuç: '+dogru+' / '+list.length);el('button','Ana menü',menu);return}
+ temizle();
+ if(no>=list.length){
+  el('h1',dogru+' / '+list.length);el('div',dogru>=list.length*0.8?'🏆 Harika gidiyorsun!':'📚 Tekrar edelim','kart');
+  altDugme('🏠 Ana menü',menu);return;
+ }
  var q=list[no],bitti=false,btn=[];
- el('p',q.g+' · '+(no+1)+'/'+list.length);el('h1',q.s);
+ el('p',q.g.replace(/^\d+ /,'')+' · '+(no+1)+' / '+list.length);
+ el('div','','',null,el('div','','cubuk')).style.width=(no+1)*100/list.length+'%';
+ el('div',q.s,'kart');
  karistir([q.d].concat(q.y)).forEach(function(c){
-  var b=el('button',c,function(){
+  var b=el('button',c,'',function(){
    if(bitti)return;bitti=true;
    if(c===q.d){dogru++;delete yanlis[q.s]}else{yanlis[q.s]=1;b.className='no'}
    btn.forEach(function(x){if(x.textContent===q.d)x.className='ok'});
-   kaydet();el('button','Sonraki ▶',function(){no++;sor()}).scrollIntoView();
+   kaydet();altDugme('Sonraki ▶',function(){no++;sor()});
   });btn.push(b);
  });
- el('button','Ana menü',menu);
+ altDugme('🏠 Ana menü',menu);
 }
 menu();
 </script></body></html>
