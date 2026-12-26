@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' version '8.5.0' }
+android {
+    namespace 'com.tarih.quiz'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.tarih.quiz'
+        minSdk 24
+        targetSdk 34
+        versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int)
+        versionName '1.0'
+    }
+    signingConfigs {
+        debug {
+            storeFile rootProject.file('tarih.keystore')
+            storePassword 'android'
+            keyAlias 'tarih'
+            keyPassword 'android'
+        }
+    }
+}
