@@ -14,6 +14,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
+          cache-disabled: true
       - name: Anahtar
         run: |
           if [ ! -f tarih.keystore ]; then
@@ -39,3 +40,4 @@ jobs:
         with:
           name: Tarih-APK
           path: app/build/outputs/apk/debug/*.apk
+          retention-days: 1
