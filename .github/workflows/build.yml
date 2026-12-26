@@ -1,0 +1,38 @@
+name: APK
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Anahtar
+        run: |
+          if [ ! -f tarih.keystore ]; then
+            keytool -genkeypair -keystore tarih.keystore -alias tarih -storepass android -keypass android -keyalg RSA -validity 10000 -dname CN=Tarih
+            git config user.name bot
+            git config user.email bot@users.noreply.github.com
+            git add tarih.keystore
+            git commit -m anahtar
+            git push
+          fi
+      - name: Hazirla
+        run: |
+          mkdir -p app/src/main/assets app/src/main/java/com/tarih/quiz
+          cp index.html s*.js app/src/main/assets/
+          cp MainActivity.java app/src/main/java/com/tarih/quiz/
+          cp AndroidManifest.xml app/src/main/
+          cp app.gradle app/build.gradle
+      - run: gradle assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tarih-APK
+          path: app/build/outputs/apk/debug/*.apk
