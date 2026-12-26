@@ -26,6 +26,9 @@ jobs:
           fi
       - name: Hazirla
         run: |
+          for f in index.html MainActivity.java AndroidManifest.xml; do
+            [ -f "$f" ] || cp ".github/workflows/$f" .
+          done
           mkdir -p app/src/main/assets app/src/main/java/com/tarih/quiz
           cp index.html s*.js app/src/main/assets/
           cp MainActivity.java app/src/main/java/com/tarih/quiz/
